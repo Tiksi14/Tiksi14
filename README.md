@@ -4,20 +4,16 @@
   Студент, який вивчає основи <b>Python</b> та <b>AI</b> 🐍🤖
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Tiksi14&label=Профіль%20переглянуто&color=blueviolet&style=flat" alt="profile views" />
-</p>
-
 ---
 
 ### 🧠 Про мене
 
 - 🎓 Навчаюсь та роблю перші кроки у програмуванні
-- 🔭 Зараз вивчаю: **Python**, основи **AI / Machine Learning**
+- 🔭 Зараз вивчаю: **Python**, основи **Machine Learning**
 - 🌱 Хочу глибше розібратись у: нейронних мережах, аналізі даних
 - 💬 Пишіть, якщо хочете обговорити навчальні проєкти чи Python
 - 📍 Дніпро, Україна
-- ⚡ Цікавлюсь: штучним інтелектом, автоматизацією, скриптами
+- ⚡ Додаткові навички: трохи вивчав HTML та CSS
 
 ---
 
@@ -37,12 +33,7 @@
 ### 📊 GitHub статистика
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Tiksi14&show_icons=true&theme=radical&hide_border=true" alt="GitHub stats" height="165"/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Tiksi14&theme=radical&hide_border=true" alt="streak stats" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tiksi14&layout=compact&theme=radical&hide_border=true" alt="top languages" />
 </p>
 
 ---
@@ -55,17 +46,7 @@
 -->
 
 - 🔹 *(скоро тут з'являться перші проєкти)*
-
----
-
-### 📫 Зв'язатися зі мною
-
-<p align="left">
-  <!-- Розкоментуйте та додайте свої посилання -->
-  <!-- <a href="https://t.me/your_username"><img src="https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white" /></a> -->
-  <!-- <a href="https://www.linkedin.com/in/your-profile"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a> -->
-</p>
-
+  
 ---
 
 <p align="center">
